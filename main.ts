@@ -1,1 +1,8 @@
-console.log("I didn't die at 12% — I retired early — my charger and I needed space, since you keep ghosting us both.");
+import { mkdirSync, writeFileSync } from "node:fs";
+
+const entry =
+  "At 12% my life flashed by: 3,000 unread emails and you opening the camera again. I chose peace.";
+
+mkdirSync("/output", { recursive: true });
+writeFileSync("/output/entry.txt", entry + "\n");
+console.log(entry);
